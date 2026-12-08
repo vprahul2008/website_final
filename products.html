@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wholesale Catalogue | R.K.Textiles Salem</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="brand-link">
+                <img src="images/logo.png" alt="R.K.Textiles R A Ramasamy Logo" class="brand-logo" width="48" height="48">
+                <span class="brand-name">R.K.Textiles</span>
+            </a>
+
+            <button type="button" id="menu-toggle" class="menu-toggle-btn" aria-label="Toggle navigation menu">
+                Menu
+            </button>
+
+            <nav id="main-nav" class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link-item">Home</a></li>
+                    <li><a href="about.html" class="nav-link-item">About</a></li>
+                    <li><a href="products.html" class="nav-link-item active">Products</a></li>
+                    <li><a href="gallery.html" class="nav-link-item">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link-item">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1 class="page-title">Wholesale Product Catalogue</h1>
+                <p class="page-subtitle">Filter by category below and enquire directly on WhatsApp for bulk pricing and order quantities.</p>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="container">
+                <!-- JavaScript Category Filter Buttons (Module 7.4) -->
+                <div id="filter-bar" class="filter-bar">
+                    <button type="button" class="filter-btn active" data-category="all">All Products</button>
+                    <button type="button" class="filter-btn" data-category="dhotis">Dhotis</button>
+                    <button type="button" class="filter-btn" data-category="shirts">Shirts</button>
+                    <button type="button" class="filter-btn" data-category="materials">Shirt Materials</button>
+                    <button type="button" class="filter-btn" data-category="shawls">Shawls</button>
+                    <button type="button" class="filter-btn" data-category="kids">Kids Garments</button>
+                    <button type="button" class="filter-btn" data-category="samy">Samy Items</button>
+                </div>
+
+                <p id="product-count" class="filter-status">Showing all wholesale varieties</p>
+
+                <!-- Product Grid -->
+                <div class="category-grid">
+                    <!-- DHOTIS -->
+                    <article class="product-card" data-category="dhotis">
+                        <img src="images/dhoti-jari.jpg" alt="Jari Dhothies" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Dhotis</span>
+                            <h2 class="card-title-custom">Jari Dhothies</h2>
+                            <p class="spec-tag">3.60mtr, 8X4, 9X5</p>
+                            <p class="card-text-custom">Traditional pure and imitation zari border dhotis crafted for auspicious weddings and festive rituals.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Jari%20Dhothies" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="dhotis">
+                        <img src="images/dhoti-plain.jpg" alt="Plain Border Dhothies" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Dhotis</span>
+                            <h2 class="card-title-custom">Plain Border Dhothies</h2>
+                            <p class="spec-tag">3.60mtr, 8X4, 9X5</p>
+                            <p class="card-text-custom">Understated classic plain border veshtis delivering soft touch and everyday traditional dignity.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Plain%20Border%20Dhothies" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="dhotis">
+                        <img src="images/dhoti-fancy.jpg" alt="Fancy Dhothies" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Dhotis</span>
+                            <h2 class="card-title-custom">Fancy Dhothies</h2>
+                            <p class="spec-tag">3.60mtr, 8X4, 9X5</p>
+                            <p class="card-text-custom">Contemporary jacquard and temple designer borders blending heritage motifs with modern elegance.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Fancy%20Dhothies" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="dhotis">
+                        <img src="images/dhoti-pattu.jpg" alt="Vaibhavam Pattu Dhothies" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Dhotis</span>
+                            <h2 class="card-title-custom">Vaibhavam Pattu Dhothies</h2>
+                            <p class="spec-tag">3.60mtr, 8X4, 9X5</p>
+                            <p class="card-text-custom">Silk-look grand dhotis designed specifically for grooms and grand temple darshans. (Also available: Ilamaran, Vetrimaarann, Shakthi Maaran, Udhayam.)</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Vaibhavam%20Pattu%20Dhothies" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <!-- SHIRTS -->
+                    <article class="product-card" data-category="shirts">
+                        <img src="images/shirt-thendral.jpg" alt="Thendral Festive Shirt" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Shirts</span>
+                            <h2 class="card-title-custom">Thendral</h2>
+                            <p class="spec-tag">Sizes 32 &ndash; 46</p>
+                            <p class="card-text-custom">Breezy lightweight formal and traditional shirt with refined collar craftsmanship and soft handfeel.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Thendral%20Shirts" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="shirts">
+                        <img src="images/shirt-amogam.jpg" alt="Amogam Celebration Shirt" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Shirts</span>
+                            <h2 class="card-title-custom">Amogam</h2>
+                            <p class="spec-tag">Sizes 32 &ndash; 46</p>
+                            <p class="card-text-custom">Flagship celebration shirt renowned for rich fabric lustre, tailored fit, and gold-trimmed accents.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Amogam%20Shirts" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="shirts">
+                        <img src="images/shirt-swayamvara.jpg" alt="Swayamvara Wedding Shirt" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Shirts</span>
+                            <h2 class="card-title-custom">Swayamvara &amp; Vishesham Thirumanam</h2>
+                            <p class="spec-tag">Sizes 32 &ndash; 46</p>
+                            <p class="card-text-custom">Bridal party and grand wedding ensemble shirts designed to pair with matching veshtis. (Also available: Valarpirai, Divyam.)</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Wedding%20Shirts" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <!-- SHIRT MATERIALS -->
+                    <article class="product-card" data-category="materials">
+                        <img src="images/material-assay.jpg" alt="Assay Shirt Material" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Shirt Materials</span>
+                            <h2 class="card-title-custom">Assay</h2>
+                            <p class="spec-tag">Custom Cuts &amp; Rolls</p>
+                            <p class="card-text-custom">Certified quality shirting fabric with smooth handfeel and crisp corporate presentation.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Assay%20Shirt%20Material" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="materials">
+                        <img src="images/material-karishma.jpg" alt="Karishma Shirt Material" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Shirt Materials</span>
+                            <h2 class="card-title-custom">Karishma</h2>
+                            <p class="spec-tag">Custom Cuts &amp; Rolls</p>
+                            <p class="card-text-custom">Supple, crease-resistant festive shirting material designed for formal and occasion shirts.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Karishma%20Shirt%20Material" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="materials">
+                        <img src="images/material-tissue.jpg" alt="Tissue Shirt Material" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Shirt Materials</span>
+                            <h2 class="card-title-custom">Tissue</h2>
+                            <p class="spec-tag">2.00 Mtr / 2.25 Mtr</p>
+                            <p class="card-text-custom">Shimmering metallic tissue shirting length for grand reception and celebratory wear.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Tissue%20Shirt%20Material" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <!-- SHAWLS -->
+                    <article class="product-card" data-category="shawls">
+                        <img src="images/shawl-chirag.jpg" alt="Chirag Ceremonial Shawl" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Shawls</span>
+                            <h2 class="card-title-custom">Chirag &amp; Roto Shawls</h2>
+                            <p class="spec-tag">Acrylic &amp; Fine Poly Weave</p>
+                            <p class="card-text-custom">Decorative ceremonial shawls with warm woven motifs and shimmering pallu details.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Chirag%20and%20Roto%20Shawls" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="shawls">
+                        <img src="images/shawl-jaal.jpg" alt="Heenna Jaal and Pure Kullu Shawls" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Shawls</span>
+                            <h2 class="card-title-custom">Heenna Jaal, Pure Kullu &amp; Rajdhani</h2>
+                            <p class="spec-tag">Jacquard &amp; Brocade</p>
+                            <p class="card-text-custom">Floral lattice jacquards, Kullu borders, and regal brocade shawls favored for honors and academies.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Jacquard%20and%20Kullu%20Shawls" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="shawls">
+                        <img src="images/shawl-tilla.jpg" alt="Tilla Ponnadai and Triveni Shawls" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Shawls</span>
+                            <h2 class="card-title-custom">Tilla Ponnadai &amp; Triveni</h2>
+                            <p class="spec-tag">Metallic Tilla Zari</p>
+                            <p class="card-text-custom">Metallic thread embroidery on South Indian ponnadai base. (Also available: Khidki, Maya Butty, Pure Jaal, Shradha, Suhana.)</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Tilla%20Ponnadai%20Shawls" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <!-- KIDS GARMENTS -->
+                    <article class="product-card" data-category="kids">
+                        <img src="images/kids-jari.jpg" alt="Kids Jari Velcro Dhoti" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Kids Garments</span>
+                            <h2 class="card-title-custom">Kids Jari &amp; Maaran Velcro Dhotis</h2>
+                            <p class="spec-tag">Ages 1 &ndash; 14 Years</p>
+                            <p class="card-text-custom">Pre-stitched Velcro waist dhotis with gold zari and traditional borders that stay secure during play.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Kids%20Velcro%20Dhotis" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="kids">
+                        <img src="images/kids-pattu.jpg" alt="Kids Pattu and Tissue Sets" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Kids Garments</span>
+                            <h2 class="card-title-custom">Kids Pattu &amp; Tissue Sets</h2>
+                            <p class="spec-tag">Ages 1 &ndash; 14 Years</p>
+                            <p class="card-text-custom">Silk-look kids dhotis with matching angavastram for weddings and rituals. (Also available: Vetrimaran, Ilamaran, Fancy, Divyam.)</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Kids%20Pattu%20Sets" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <!-- SAMY ITEMS -->
+                    <article class="product-card" data-category="samy">
+                        <img src="images/samy-vinayagar.jpg" alt="MLA Vinayagar Set and Navagraham Sets" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Samy Items</span>
+                            <h2 class="card-title-custom">MLA Vinayagar &amp; Navagraham Sets</h2>
+                            <p class="spec-tag">Full Deity &amp; 9-Piece Sacred Sets</p>
+                            <p class="card-text-custom">Complete decorative vastra sets for Lord Ganesha worship and nine-color sets for temple homams.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Vinayagar%20and%20Navagraham%20Sets" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="samy">
+                        <img src="images/samy-thundu.jpg" alt="Assay Samy Thundu and Iyer Thundu" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Samy Items</span>
+                            <h2 class="card-title-custom">Assay Samy Thundu &amp; Iyer Thundu</h2>
+                            <p class="spec-tag">3x2, 4x3 &amp; 6x3 Feet</p>
+                            <p class="card-text-custom">Devotional cotton towels and Vedic priest vastram woven for temple rituals and abishekams.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Assay%20Samy%20Thundu" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="samy">
+                        <img src="images/samy-sarees.jpg" alt="Samy Sarees, Frill Pavadai and Samy Screen" class="card-img">
+                        <div class="card-body-custom">
+                            <span class="cat-tag">Samy Items</span>
+                            <h2 class="card-title-custom">Samy Sarees, Frill Pavadai &amp; Screens</h2>
+                            <p class="spec-tag">Custom Deity &amp; Altar Sizes</p>
+                            <p class="card-text-custom">Sacred miniature deity sarees, pleated Amman frill pavadai, sanctum altar screens, and Samy Kreedam.</p>
+                            <a href="https://wa.me/919361699499?text=Wholesale%20Enquiry:%20Samy%20Sarees%20and%20Screens" class="card-link-btn" target="_blank">Enquire on WhatsApp</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-banner">
+            <div class="container text-center">
+                <h2 class="cta-banner-title">Need Bulk Pricing or Custom Rolls?</h2>
+                <p class="cta-banner-text">Send us your required categories and quantities through our bulk inquiry form.</p>
+                <div class="cta-group justify-center">
+                    <a href="contact.html" class="btn-primary-gold">Go to Bulk Inquiry Form</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <h3 class="footer-heading">R.K.Textiles</h3>
+                    <p class="footer-text">Wholesale textile manufacturers and suppliers in Salem, Tamil Nadu since 1940.</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About &amp; Heritage</a></li>
+                        <li><a href="products.html">Wholesale Catalogue</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                        <li><a href="contact.html">Bulk Inquiry &amp; Map</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h3 class="footer-heading">Contact Salem Desk</h3>
+                    <p class="footer-text">Phone: <a href="tel:+919361699499" class="footer-inline-link">9361699499</a></p>
+                    <p class="footer-text">Hours: 10:00 AM &ndash; 7:00 PM</p>
+                    <p class="footer-text">Address: Salem, Tamil Nadu [TO REPLACE]</p>
+                    <p class="footer-text">
+                        <a href="https://share.google/LN5qj3MSMszJ917BJ" class="footer-inline-link" target="_blank">Open Location in Google Maps</a>
+                    </p>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <p class="footer-copy">&copy; 2026 R.K.Textiles, Salem. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
